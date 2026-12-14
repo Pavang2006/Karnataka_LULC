@@ -1,0 +1,6 @@
+{
+  "name": "Karnataka GeoAI – Land Intelligence System",
+  "description": "Interactive GIS web application for exploring Karnataka land use, land cover, forests, soil fertility, vegetation indices, environmental layers, and 2030 GeoAI predictions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
